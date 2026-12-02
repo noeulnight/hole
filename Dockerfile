@@ -24,8 +24,6 @@ RUN pnpm --filter @hole/api deploy --legacy --prod /prod/api
 
 FROM node:22.23.5-alpine AS runtime
 
-RUN apk upgrade --no-cache
-
 WORKDIR /app
 ENV NODE_ENV=production
 
